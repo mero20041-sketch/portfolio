@@ -203,7 +203,7 @@ p{margin:0}
   border-bottom:1px solid rgba(110,231,200,.3);padding-bottom:1px;
 }
 .inline-link:hover{border-color:var(--accent)}
-#aeroclear,#asi-hack{scroll-margin-top:96px}
+#aeroclear,#asi-hack,#tawar,#gravityx{scroll-margin-top:96px}
 .product-notes{margin:20px 0 0;border-top:1px solid var(--line-soft)}
 .product-notes>div{padding:11px 0;border-bottom:1px solid var(--line-soft)}
 .product-notes dt{
@@ -378,7 +378,7 @@ p{margin:0}
   .certs{grid-template-columns:1fr;gap:26px}
   .cert img{aspect-ratio:auto}
   .award-media{grid-template-columns:1fr;max-width:100%}
-  #aeroclear,#asi-hack{scroll-margin-top:132px}
+  #aeroclear,#asi-hack,#tawar,#gravityx{scroll-margin-top:132px}
   .onfloor-strip{grid-template-columns:1fr 1fr;gap:10px}
   .onfloor-strip figure:last-child{grid-column:1/-1}
   .onfloor-strip figure:last-child img{aspect-ratio:2/1}
