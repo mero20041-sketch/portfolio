@@ -287,6 +287,14 @@ p{margin:0}
 
 /* certificates */
 .certs{display:grid;grid-template-columns:repeat(3,1fr);gap:30px 22px}
+.cert-feature{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:0 28px;align-items:start}
+.cert-feature .cert{margin:0}
+.cert-feature-day{min-width:0}
+.cert-feature-label{
+  font:500 10.5px/1.6 var(--mono);text-transform:uppercase;letter-spacing:.1em;
+  color:var(--dim);margin:0 0 14px;
+}
+.cert-feature .gallery{margin-top:0}
 .cert{margin:0;display:flex;flex-direction:column}
 .cert a{display:block;text-decoration:none}
 .cert img{
@@ -375,6 +383,8 @@ p{margin:0}
   .contact-actions{align-items:stretch}
   .contact-actions .btn{width:100%;font-size:14px;padding:13px 16px}
   .footer{padding:24px 0 34px}
+  .cert-feature{grid-template-columns:1fr;gap:18px}
+  .cert-feature .cert{max-width:340px}
   .certs{grid-template-columns:1fr;gap:26px}
   .cert img{aspect-ratio:auto}
   .award-media{grid-template-columns:1fr;max-width:100%}
