@@ -422,9 +422,9 @@ p{margin:0}
 
 /* image loading skeletons: a soft shimmer where a photo will land, cleared once it loads */
 img.is-loading{
-  background:linear-gradient(100deg,var(--panel) 18%,#182130 40%,var(--panel) 62%);
-  background-size:220% 100%;
-  animation:imgShimmer 1.4s linear infinite;
+  background:linear-gradient(100deg,#101822 14%,#243349 40%,#2c3d57 50%,#243349 60%,#101822 86%);
+  background-size:200% 100%;
+  animation:imgShimmer 1.3s linear infinite;
 }
 img.is-loaded{animation:none;background:var(--panel)}
 @keyframes imgShimmer{from{background-position:130% 0}to{background-position:-130% 0}}
