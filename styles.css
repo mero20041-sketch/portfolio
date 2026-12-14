@@ -309,6 +309,8 @@ p{margin:0}
 .onfloor-strip figcaption{font-size:12px;color:var(--dim);margin-top:9px;line-height:1.45}
 .onfloor-strip.strip-2{grid-template-columns:1fr 1fr}
 .onfloor-strip.strip-2 figure:last-child{grid-column:auto}
+.onfloor-strip.strip-2 figure.wide{grid-column:1/-1}
+.onfloor-strip.strip-2 figure.wide img{aspect-ratio:16/9;object-position:50% 42%}
 
 /* certificates */
 .certs{display:grid;grid-template-columns:repeat(3,1fr);gap:30px 22px}
@@ -413,6 +415,8 @@ p{margin:0}
   .onfloor-strip.strip-2{grid-template-columns:1fr}
   .onfloor-strip.strip-2 figure:last-child{grid-column:auto}
   .onfloor-strip.strip-2 figure:last-child img{aspect-ratio:4/3}
+  .onfloor-strip.strip-2 figure.wide{grid-column:1/-1}
+  .onfloor-strip.strip-2 figure.wide img{aspect-ratio:16/9;object-position:50% 42%}
 }
 
 @media (prefers-reduced-motion:reduce){
