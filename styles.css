@@ -203,7 +203,7 @@ p{margin:0}
   border-bottom:1px solid rgba(110,231,200,.3);padding-bottom:1px;
 }
 .inline-link:hover{border-color:var(--accent)}
-#aeroclear,#asi-hack,#tawar,#gravityx{scroll-margin-top:96px}
+#aeroclear,#asi-hack,#tawar,#gravityx,#ecosolar,#spaceapps-2024,#spaceapps-2026,#isef{scroll-margin-top:96px}
 .product-notes{margin:20px 0 0;border-top:1px solid var(--line-soft)}
 .product-notes>div{padding:11px 0;border-bottom:1px solid var(--line-soft)}
 .product-notes dt{
@@ -261,6 +261,15 @@ p{margin:0}
 .award-media a{display:block;text-decoration:none}
 .award-media a:hover img{border-color:#2a3a4a}
 .award-media figcaption{font-size:12px;color:var(--dim);margin-top:8px;line-height:1.45}
+.awards li.award-feature{padding:26px 0 32px;align-items:start}
+.awards .award-note{font-size:15.5px;line-height:1.6;color:#c6d0db;margin-top:12px;max-width:66ch}
+.awards .award-sub{
+  font:500 10.5px/1.6 var(--mono);text-transform:uppercase;letter-spacing:.1em;
+  color:var(--dim);margin:28px 0 12px;
+}
+.awards .gallery{margin-top:0;max-width:860px}
+.award-doc{max-width:360px;margin-top:22px}
+.award-doc .cert{margin:0}
 
 .research-figure{margin:34px 0 0}
 .research-figure a{display:block;text-decoration:none}
@@ -287,14 +296,6 @@ p{margin:0}
 
 /* certificates */
 .certs{display:grid;grid-template-columns:repeat(3,1fr);gap:30px 22px}
-.cert-feature{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:0 28px;align-items:start}
-.cert-feature .cert{margin:0}
-.cert-feature-day{min-width:0}
-.cert-feature-label{
-  font:500 10.5px/1.6 var(--mono);text-transform:uppercase;letter-spacing:.1em;
-  color:var(--dim);margin:0 0 14px;
-}
-.cert-feature .gallery{margin-top:0}
 .cert{margin:0;display:flex;flex-direction:column}
 .cert a{display:block;text-decoration:none}
 .cert img{
@@ -383,12 +384,11 @@ p{margin:0}
   .contact-actions{align-items:stretch}
   .contact-actions .btn{width:100%;font-size:14px;padding:13px 16px}
   .footer{padding:24px 0 34px}
-  .cert-feature{grid-template-columns:1fr;gap:18px}
-  .cert-feature .cert{max-width:340px}
+  .award-doc{max-width:100%}
   .certs{grid-template-columns:1fr;gap:26px}
   .cert img{aspect-ratio:auto}
   .award-media{grid-template-columns:1fr;max-width:100%}
-  #aeroclear,#asi-hack,#tawar,#gravityx{scroll-margin-top:132px}
+  #aeroclear,#asi-hack,#tawar,#gravityx,#ecosolar,#spaceapps-2024,#spaceapps-2026,#isef{scroll-margin-top:132px}
   .onfloor-strip{grid-template-columns:1fr 1fr;gap:10px}
   .onfloor-strip figure:last-child{grid-column:1/-1}
   .onfloor-strip figure:last-child img{aspect-ratio:2/1}
