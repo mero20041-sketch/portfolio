@@ -163,6 +163,7 @@ p{margin:0}
 .case-body{max-width:70ch;color:#c6d0db;font-size:16.5px;margin-bottom:14px}
 .gallery{margin-top:30px;column-gap:16px}
 .gallery-3{column-count:3}
+.gallery-2{column-count:2}
 .gallery figure{margin:0 0 16px;break-inside:avoid}
 .gallery img{
   width:100%;border-radius:12px;border:1px solid var(--line);
@@ -279,9 +280,6 @@ p{margin:0}
 }
 .research-figure a:hover img{border-color:#2a3a4a}
 .research-figure figcaption{font-size:12.5px;color:var(--dim);margin-top:10px;line-height:1.45}
-.figure-pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:34px}
-.figure-pair .research-figure{margin:0}
-.figure-pair .research-figure img{aspect-ratio:4/3;object-fit:cover}
 
 /* on the floor strip */
 .onfloor{margin-top:44px}
@@ -382,6 +380,7 @@ p{margin:0}
 @media (max-width:600px){
   .wrap{padding:0 20px}
   body{font-size:16px}
+  .gallery-2{column-count:1}
   .gallery-3{column-count:1}
   .device-pair{grid-template-columns:1fr 96px}
   .hero-actions .btn{width:100%}
@@ -394,8 +393,6 @@ p{margin:0}
   .cert img{aspect-ratio:auto}
   .award-media{grid-template-columns:1fr;max-width:100%}
   #aeroclear,#asi-hack,#tawar,#gravityx,#ecosolar,#spaceapps-2024,#spaceapps-2026,#isef{scroll-margin-top:132px}
-  .figure-pair{grid-template-columns:1fr;gap:22px}
-  .figure-pair .research-figure img{aspect-ratio:auto}
   .onfloor-strip{grid-template-columns:1fr 1fr;gap:10px}
   .onfloor-strip figure:last-child{grid-column:1/-1}
   .onfloor-strip figure:last-child img{aspect-ratio:2/1}
